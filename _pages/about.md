@@ -44,9 +44,8 @@ I am a Ph.D. student at Guanghua School of Management, Peking University. Prior 
   **Hui Yang**, Wan Tian, Tao Ren, Zhongyi Li, Yijie Peng.  
   **ICLR** 2027.
   
-- [**Adaptive Robust Estimator for Multi-Agent Reinforcement Learning**](https://openreview.net/forum?id=H47ygC2MKi)
-
-  Zhongyi Li, Wan Tian, Jingyu Chen, Kangyao Huang, Huiming Zhang, **Hui Yang**, Tao Ren, Jinyang Jiang, Yijie Peng, Yikun Ban, Fuzhen Zhuang.
+- [**Adaptive Robust Estimator for Multi-Agent Reinforcement Learning**](https://openreview.net/forum?id=H47ygC2MKi)  
+  Zhongyi Li, Wan Tian, Jingyu Chen, Kangyao Huang, Huiming Zhang, **Hui Yang**, Tao Ren, Jinyang Jiang, Yijie Peng, Yikun Ban, Fuzhen Zhuang.  
   **NeurIPS** 2026.
   
 - [**RiskPO: Risk-based Policy Optimization with Verifiable Reward for LLM Post‑Training**](https://openreview.net/forum?id=KjHB7rebQO)  
