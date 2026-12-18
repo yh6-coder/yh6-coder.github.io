@@ -45,6 +45,7 @@ I am a Ph.D. student at Guanghua School of Management, Peking University. Prior 
   **ICLR** 2027.
   
 - [**Adaptive Robust Estimator for Multi-Agent Reinforcement Learning**](https://openreview.net/forum?id=H47ygC2MKi)
+
   Zhongyi Li, Wan Tian, Jingyu Chen, Kangyao Huang, Huiming Zhang, **Hui Yang**, Tao Ren, Jinyang Jiang, Yijie Peng, Yikun Ban, Fuzhen Zhuang.
   **NeurIPS** 2026.
   
